@@ -1,0 +1,5 @@
+export * from './modules/Student.ts'
+export * from './modules/Admin.ts'
+export * from './modules/Captcha.ts'
+export * from './modules/Grade.ts'
+export * from './modules/Class.ts'

@@ -1,0 +1,6 @@
+# 使用 ** 匹配任意深度
+**/*.env
+**/target/
+**/node_modules/
+.idea/
+*.iml

@@ -1,0 +1,25 @@
+server:
+  port: 3000
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/stu_db?useUnicode=true&characterEncoding=utf-8
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  redis:
+    host: localhost
+    port: 6379
+    password: 123456
+    timeout: 3000ms
+    lettuce:
+      pool:
+        max-active: 8
+        max-idle: 8
+        min-idle: 0
+jwt:
+  secret-key: rqwerqwerwterwyertwertwertertrrrr
+  token-name: token
+  ttl: 600000
+logging:
+  level:
+    com.sxy.admin.mapper: debug
