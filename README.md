@@ -1,0 +1,1 @@
+该项目基于springboot+mybatis-plus+vue3搭建的一套学生管理系统
